@@ -48,3 +48,16 @@ img { float: none !important; display: block; width: auto !important; max-width:
     top: 1em !important;
   }
 }
+/* Kompakte Abstände für Aufzählungslisten */
+.content ul li,
+.content ol li {
+  margin-top: 0.2em !important;
+  margin-bottom: 0.2em !important;
+  line-height: 1.5 !important;
+}
+
+.content ul li p,
+.content ol li p {
+  margin-top: 0 !important;
+  margin-bottom: 0.2em !important;
+}
