@@ -61,3 +61,21 @@ img { float: none !important; display: block; width: auto !important; max-width:
   margin-top: 0 !important;
   margin-bottom: 0.2em !important;
 }
+/* Punkte innerhalb einer Liste kompakt halten */
+.content ul li,
+.content ol li {
+  margin-top: 0.15em !important;
+  margin-bottom: 0.15em !important;
+  line-height: 1.5 !important;
+}
+
+.content ul li p,
+.content ol li p {
+  margin: 0 !important;
+}
+
+/* Abstand bei einer Leerzeile (zwischen zwei getrennten Listen) erhalten */
+.content ul + ul,
+.content ol + ol {
+  margin-top: 1.2em !important;
+}
