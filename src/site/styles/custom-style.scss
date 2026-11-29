@@ -73,9 +73,3 @@ img { float: none !important; display: block; width: auto !important; max-width:
 .content ol li p {
   margin: 0 !important;
 }
-
-/* Abstand bei einer Leerzeile (zwischen zwei getrennten Listen) erhalten */
-.content ul + ul,
-.content ol + ol {
-  margin-top: 1.2em !important;
-}
