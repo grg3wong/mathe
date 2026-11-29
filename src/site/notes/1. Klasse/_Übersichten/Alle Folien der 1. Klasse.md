@@ -9,14 +9,14 @@
 - t1p.de/G14  Geraden
 - t1p.de/G15  Abstand
 - t1p.de/G16  Winkel
-
+---
 - t1p.de/S10- Diagramme
 - t1p.de/S11- Kennzahlen
-
+---
 - t1p.de/V10  Formeln und Rechengesetze
 - t1p.de/V11- Gleichungen
 - t1p.de/V12- Römische Zahlen
-
+---
 - t1p.de/Z10  Grundrechnungsarten und Rechengesetze
 - t1p.de/Z11  Zahlensystem und Runden
 - t1p.de/Z12  Dezimalzahlen
