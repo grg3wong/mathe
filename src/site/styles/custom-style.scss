@@ -73,3 +73,11 @@ img { float: none !important; display: block; width: auto !important; max-width:
 .content ol li p {
   margin: 0 !important;
 }
+/* Alle Callout-Boxen sauber untereinander und volle Breite */
+.callout {
+  float: none !important;
+  clear: both !important;
+  width: 100% !important;
+  box-sizing: border-box;
+  margin: 1rem 0 !important;
+}
